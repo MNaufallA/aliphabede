@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selamat Ulang Tahun, Jamal!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="confetti-container"></div>
+
+        <div id="start-screen" class="screen active">
+            <div class="ui-panel">
+                <h1>Alip's GTR R34 Jumping!</h1>
+                <p>Capai skor 22 untuk membuka hadiah sapisial!</p>
+                <button id="start-button">Mulai Bermain</button>
+                <div class="how-to-play">
+                    <h3>Cara Bermain:</h3>
+                    <div class="guide-item">
+                        <span class="guide-action">Tahan & Lepas Klik</span> untuk melompat.
+                    </div>
+                    <div class="guide-item">
+                        <div class="platform-guide falling"></div> Awas <span class="warning-text"> jatuh </span>, Lip!
+                    </div>
+                    <div class="guide-item">
+                        <div class="platform-guide moving"></div> Awas <span class="moving-text"> gerak </span>, Lip!
+                    </div>
+                    <p class="goal-text">Lompati terus sampe dapet skor 22 Bangs!</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="game-screen" class="screen">
+            <div id="score-display">⭐ SKOR: 0</div>
+            <div id="player-nametag">Alip GTR R34</div>
+            <div id="start-marker" class="race-marker">
+                <div class="pole left"></div>
+                <div class="pole right"></div>
+                <div class="banner">START</div>
+            </div>
+            <div id="finish-marker" class="race-marker">
+                <div class="pole left"></div>
+                <div class="pole right"></div>
+                <div class="banner">FINISH!</div>
+            </div>
+            <canvas id="game-canvas"></canvas>
+            <div id="power-gauge-container">
+                <div class="gauge-label">POWER</div>
+                <div id="power-gauge">
+                    <div id="power-gauge-fill"></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="game-over-screen" class="screen">
+            <div class="ui-panel">
+                 <h1>Gagal!</h1>
+                 <p class="final-scores">Skor Akhir: <span id="final-score">0</span></p>
+                <button id="retry-button">Coba Lagi</button>
+            </div>
+        </div>
+
+        <div id="victory-screen" class="screen">
+            <div class="ui-panel">
+                <h1>Angjazz Menang!</h1>
+                <p>Klik Hadiah untuk Membukanya</p>
+                <div id="prize-box" title="Klik untuk membuka"></div>
+            </div>
+        </div>
+
+        <div id="card-screen" class="screen">
+            <div class="card">
+                <div class="card-content">
+                    <h2>SENGLAMAT TAMBAH TUWIR, JAWIR (alip)!</h2>
+                    <p>
+                        Semoga panjang umur, sehat selalu, dan semua cita-citamu tercapai. Semoga bisa menjadi pro player romblox!
+                    </p>
+                    <p class="signature">Dari JAMAL.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
